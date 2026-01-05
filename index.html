@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Fabricação</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Calculadora de Fabricação</h1>
+  <p class="subtitulo">Produção • Colômbia RP</p>
+
+  <div class="parceria">
+    <label><input type="radio" name="parceria" value="sem" checked> Sem parceria</label>
+    <label><input type="radio" name="parceria" value="com"> Com parceria</label>
+  </div>
+
+  <div class="campo">
+    <label>Produto</label>
+    <select id="produto">
+      <option value="corda">Corda</option>
+      <option value="mochila">Mochila</option>
+      <option value="colete">Colete</option>
+      <option value="capuz">Capuz</option>
+      <option value="algema">Algema</option>
+      <option value="usb">USB Hacker</option>
+      <option value="c4">C4</option>
+      <option value="ticket">Ticket</option>
+      <option value="bolsa">Bolsa de Saque</option>
+    </select>
+  </div>
+
+  <div class="campo">
+    <label>Quantidade</label>
+    <input type="number" id="quantidade" value="1" min="1">
+  </div>
+
+  <button onclick="calcular()">Calcular</button>
+
+  <div id="resultado"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
